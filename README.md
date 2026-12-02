@@ -2,6 +2,7 @@
 
 | Indexed | Account | 
 | :--- | :--- | 
+| @grok | Grok |
 | @PressSec_JP | 内閣広報 |
 | @takaichi_sanae | 当代総理 |
 | @shukan_shincho | 週刊新潮 |
